@@ -4,7 +4,7 @@
 
 ### A Research Initiative for Embodied Intelligence
 
-A long-term, open research program. Not a single lab, not a single model.
+A long-term, open research program.
 
 </div>
 

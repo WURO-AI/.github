@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="wuro_logo.png" width="160" alt="WURO">
+<img src="https://raw.githubusercontent.com/WURO-AI/.github/main/profile/wuro_logo.png" width="160" alt="WURO">
 
 ### World Understanding and Robotics
 
@@ -12,8 +12,8 @@ A research initiative for embodied intelligence. Long-term and open.
 
 ## 📣 News
 
-- **2026 · 12** M-WAM is accepted to **ICLR 2027**. 🎉 Congratulations to the M-WAM team. M-WAM joins WURO as our first project. [Project page →](https://wuro-ai.github.io/M-WAM/)
-- **2026 · 12** WURO launches. More projects will follow.
+- **2026 · 12** &nbsp;|&nbsp; M-WAM is accepted to **ICLR 2027**. 🎉 Congratulations to the M-WAM team. M-WAM joins WURO as our first project. [Project page →](https://wuro-ai.github.io/M-WAM/)
+- **2026 · 12** &nbsp;|&nbsp; WURO launches. More projects will follow.
 
 ## 🚀 Projects
 

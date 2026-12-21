@@ -2,28 +2,30 @@
 
 <img src="wuro_logo.png" width="160" alt="WURO">
 
-### A Research Initiative for Embodied Intelligence
+### World Understanding and Robotics
 
-A long-term, open research program.
+A research initiative for embodied intelligence. Long-term and open.
+
+[**🌐 wuro-ai.github.io**](https://wuro-ai.github.io/)
 
 </div>
+
+## 📣 News
+
+- **2026 · 12** 🎉 Congrats to the M-WAM team! M-WAM is accepted to **ICLR 2027** and joins WURO as our first project. [Meet M-WAM →](https://wuro-ai.github.io/M-WAM/)
+- **2026 · 12** 🚀 Hello, world. WURO is live!
+
+## 🚀 Projects
+
+| Project | Venue | Links |
+|---|---|---|
+| **M-WAM** · Motion-Centric World Action Model<br><sub>Don't imagine pixels. Imagine 3D motion, and motion only.</sub> | ICLR 2027 | [Project page](https://wuro-ai.github.io/M-WAM/) · [Paper](https://arxiv.org/abs/2611.37674) · [Code](https://github.com/WURO-AI/M-WAM) |
 
 ## 🧭 Directions
 
 | | Direction | Focus |
 |:---:|---|---|
-| 🌍 | **WURO · World** | World representations and world models |
-| 🦾 | **WURO · Action** | Action generation and motion control |
-| 🧠 | **WURO · Reason** | Reasoning, planning and autonomous decision-making |
-| 👁️ | **WURO · Sense** | Vision, touch and physical perception |
-
-## 🚀 Projects
-
-| Project | Direction | Venue | Links |
-|---|---|---|---|
-| **M-WAM** · Motion-Centric World Action Model<br><sub>Don't imagine pixels. Imagine 3D motion, and motion only.</sub> | World · Action | ICLR 2027 | [Paper](https://arxiv.org/abs/2611.37674) · [Code](https://github.com/WURO-AI/M-WAM) · [🤗 Model](https://huggingface.co/WURO-AI/M-WAM) · [🤗 Data](https://huggingface.co/collections/WURO-AI/m-wam) · [Project page](https://wuro-ai.github.io/M-WAM/) |
-
-## 🤝 Independent & Collaborative
-
-Each project is led by its own researchers, with its own paper, authors and project page.
-With their consent, collaborators share **WURO** as a common research identity.
+| 🌍 | **World** | World representations and world models |
+| 🦾 | **Action** | Action generation and motion control |
+| 🧠 | **Reason** | Reasoning, planning and autonomous decision-making |
+| 👁️ | **Sense** | Vision, touch and physical perception |

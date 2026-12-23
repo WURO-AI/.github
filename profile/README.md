@@ -4,7 +4,9 @@
 
 ### World Understanding and Robotics
 
-A research initiative for embodied intelligence. Long-term and open.
+A research initiative for embodied intelligence. Open source and long-term.
+
+From researchers at Shanghai Jiao Tong University, the National University of Singapore, A*STAR and Shanghai Innovation Institute.
 
 [**🌐 wuro-ai.github.io**](https://wuro-ai.github.io/)
 
